@@ -35,6 +35,4 @@ Foi implementada uma estratégia de recuperação de erros simples por **pânico
 ## 4. Conclusão
 O parser cumpre todos os requisitos do enunciado, fornecendo uma visualização clara da árvore sintática e demonstrando resiliência a erros comuns de sintaxe através do mecanismo de recuperação.
 
----
-**Desenvolvido por:** Manus AI
-**Data:** 08 de Junho de 2026
+Letícia Silva Melo
